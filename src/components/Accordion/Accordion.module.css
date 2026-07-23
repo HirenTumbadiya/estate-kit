@@ -1,0 +1,72 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  font-family: var(--font-sans);
+}
+
+.item {
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  background-color: var(--color-card-bg);
+  overflow: hidden;
+  transition: border-color var(--transition-speed) ease;
+}
+
+.itemActive {
+  border-color: var(--color-primary);
+}
+
+.header {
+  margin: 0;
+  display: block;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 1.25rem 1.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-align: left;
+  background: transparent;
+  color: var(--color-text);
+  transition: color var(--transition-speed) ease;
+}
+
+.trigger:hover {
+  color: var(--color-primary);
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-left: 1rem;
+  transition: transform var(--transition-speed) cubic-bezier(0.16, 1, 0.3, 1);
+  color: var(--color-primary);
+}
+
+.iconRotated {
+  transform: rotate(180deg);
+}
+
+.panel {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: max-height var(--transition-speed) cubic-bezier(0.16, 1, 0.3, 1), opacity var(--transition-speed) ease;
+}
+
+.panelOpen {
+  max-height: 20rem; /* Fallback max height for pure CSS transitions */
+  opacity: 1;
+}
+
+.content {
+  padding: 0 1.5rem 1.5rem 1.5rem;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}

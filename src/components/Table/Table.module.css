@@ -1,0 +1,70 @@
+.responsiveWrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--border-radius);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-card-bg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin-bottom: 1.5rem;
+}
+
+/* Accessible focus ring for scrollable container */
+.responsiveWrapper:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-sans);
+  text-align: left;
+  min-width: 600px; /* Forces horizontal scrolling on very narrow screens */
+}
+
+.thead {
+  background-color: var(--color-primary);
+  color: var(--color-bg);
+}
+
+.th {
+  padding: 1rem 1.5rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid var(--color-border);
+}
+
+:global([data-theme="high-contrast-slate"]) .th {
+  color: var(--color-text);
+  border-bottom: 2px solid var(--color-text);
+}
+
+.tr {
+  border-bottom: 1px solid var(--color-border);
+  transition: background-color var(--transition-speed) ease;
+}
+
+.tr:last-child {
+  border-bottom: none;
+}
+
+.tr:hover {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+:global([data-theme="cream-light"]) .tr:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.td {
+  padding: 1.25rem 1.5rem;
+  font-size: 0.9375rem;
+  color: var(--color-text);
+  vertical-align: middle;
+}
+
+.tdMuted {
+  color: var(--color-text-muted);
+}
